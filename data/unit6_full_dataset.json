@@ -1,0 +1,382 @@
+[
+  {
+    "id": "obj0",
+    "email": "user0@example.com",
+    "username": "user0",
+    "profile": {
+      "name": "User 0",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key0",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj1",
+    "email": "user1@example.com",
+    "username": "user1",
+    "profile": {
+      "name": "User 1",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key1",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj2",
+    "email": "user2@example.com",
+    "username": "user2",
+    "profile": {
+      "name": "User 2",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key2",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj3",
+    "email": "user3@example.com",
+    "username": "user3",
+    "profile": {
+      "name": "User 3",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key3",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj4",
+    "email": "user4@example.com",
+    "username": "user4",
+    "profile": {
+      "name": "User 4",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key4",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj5",
+    "email": "user5@example.com",
+    "username": "user5",
+    "profile": {
+      "name": "User 5",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key5",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj6",
+    "email": "user6@example.com",
+    "username": "user6",
+    "profile": {
+      "name": "User 6",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key6",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj7",
+    "email": "user7@example.com",
+    "username": "user7",
+    "profile": {
+      "name": "User 7",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key7",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj8",
+    "email": "user8@example.com",
+    "username": "user8",
+    "profile": {
+      "name": "User 8",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key8",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  },
+  {
+    "id": "obj9",
+    "email": "user9@example.com",
+    "username": "user9",
+    "profile": {
+      "name": "User 9",
+      "company": "example",
+      "dob": "1990-01-01",
+      "address": "123 Street",
+      "location": {
+        "lat": 0.0,
+        "long": 0.0
+      },
+      "about": "About"
+    },
+    "apiKey": "key9",
+    "roles": [
+      "member"
+    ],
+    "createdAt": "2012-01-01",
+    "updatedAt": "2012-01-02",
+    "socialSimilarity": {
+      "dailyEngagement": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "contentPreference": "text",
+      "postingFrequency": 3,
+      "followerGrowthRate": 0.05,
+      "engagementLevel": "medium",
+      "userSimilarityScore": 0.5
+    }
+  }
+]
